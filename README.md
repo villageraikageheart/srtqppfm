@@ -36,4 +36,4 @@ Professional **Chief Architect Nexus** toolkit for advanced workflows, featuring
 
 ## ⚠️ Disclaimer
 > [!CAUTION]
-> This repository is provided for educational and utility purposes only. Use at your own discretion. 
+> This repository is provided for educational and utility purposes only. Use at your own discretion.  
